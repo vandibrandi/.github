@@ -1,10 +1,26 @@
 # Payam Avaran Tejarat Vandad
 
+<div align="center">
+  <img src="./assets/vandad-banner.svg" alt="Payam Avaran Tejarat Vandad — Business, Creative and Technology across four markets" width="100%" />
+</div>
+
+<div align="center">
+
+**English** · [فارسی](README_FA.md) · [Türkçe](README_TR.md) · [العربية](README_AR.md)
+
+</div>
+
 **One company. Three complementary business divisions. One vision for sustainable growth.**
 
-Payam Avaran Tejarat Vandad Company (Vandad) is an Iranian business and technology company operating across digital solutions, branding and creative communications, and technology venture development.
+Payam Avaran Tejarat Vandad Company (Vandad) is a business and technology company operating across digital solutions, branding and creative communications, and technology venture development. Our activities address the markets of Iran, the United Arab Emirates, Türkiye, and Canada.
 
-Our three public-facing brands serve different markets and business needs while operating under the same legal entity. They are complementary divisions—not separate parent companies.
+**Geographic reach**
+- 🇮🇷 Iran
+- 🇦🇪 United Arab Emirates
+- 🇹🇷 Türkiye
+- 🇨🇦 Canada
+
+These countries represent the markets and geographic scope targeted by our activities. This does not imply a separate legal entity or a registered office in each country.
 
 ---
 
@@ -111,7 +127,7 @@ We believe meaningful results come from combining business understanding, creati
 
 - **Legal entity:** Payam Avaran Tejarat Vandad Company
 - **Operating since:** 2013
-- **Country:** Iran
+- **Geographic reach:** 🇮🇷 Iran · 🇦🇪 United Arab Emirates · 🇹🇷 Türkiye · 🇨🇦 Canada
 - **GitHub organization:** [github.com/vandibrandi](https://github.com/vandibrandi)
 
 **ECCV, Vandi Brandi, and Vandad Accelerator are three business divisions and brands operating under one legal entity: Payam Avaran Tejarat Vandad Company.** Their areas of activity differ, while their company identity is shared.
