@@ -1,4 +1,4 @@
-# شركة پیام‌آوران تجارت ونداد
+# شركة بيام آوران تجارت ونداد
 
 <div align="center">
   <img src="./assets/vandad-banner.svg" alt="Payam Avaran Tejarat Vandad — الأعمال والإبداع والتكنولوجيا" width="100%" />
